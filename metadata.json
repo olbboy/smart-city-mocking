@@ -1,0 +1,8 @@
+{
+  "name": "C-VISION Smart City Manager",
+  "description": "A world-class, futuristic smart city management dashboard featuring real-time GIS tracking, event dispatching, and AI-powered analytics using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
